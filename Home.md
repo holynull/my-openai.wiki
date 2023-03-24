@@ -1,3 +1,3 @@
 Welcome to the my-openai wiki!
 
-[啊啊啊啊](./1.md)
+[OpenAI-Documentation-笔记一](./OpenAI-Documentation-笔记一)
