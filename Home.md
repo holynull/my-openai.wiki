@@ -4,4 +4,4 @@ Welcome to the my-openai wiki!
 
 [OpenAI-Documentation-笔记二](./OpenAI-Documentation-笔记二)
 
-[OpenAI-Documentation-笔记三](./node3)
+[OpenAI-Documentation-笔记三](./笔记三)
