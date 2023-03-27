@@ -1,3 +1,9 @@
+OpenAI训练项目：https://github.com/holynull/my-openai
+
+在执行`make create`前，需要执行`souce ./set_api_key.sh`，来设置API Key。
+
+创建训练任务之后，过了几分钟后，job进入队列。直到训练结束需要30分钟左右。
+
 ```
 $ make create
 openai api fine_tunes.create -t dataset_1.jsonl -m davinci --suffix "metapath_"
