@@ -7,3 +7,5 @@ Welcome to the my-openai wiki!
 [笔记三](./笔记三)
 
 [笔记四](./笔记四)
+
+[笔记五](./笔记五)
