@@ -18,7 +18,13 @@
 
 代码参考：https://github.com/holynull/my-openai/blob/main/gen_data.py
 
-## 第二步，利用`GPT3`中的`text-davinci-003`模型，生成`questions`。
+## 第二步，利用`GPT3`中的`text-davinci-003`模型，生成`questions`
+
+简单说，就是向`text-davinci-003`输入如下`prompt`:
+
+```
+"Write questions based on the text below\n\nText: {context}\n\nQuestions:\n1."
+```
 
 `questions`字段就是`text-davinci-003`模型生成的问题。每一条数据，能够分析出若干条问题不等。
 
@@ -26,7 +32,13 @@
 
 代码参考：https://github.com/holynull/my-openai/blob/main/get_quetions.py
 
-## 第三步，利用`GPT3`中的`text-davinci-003`模型，根据`context`和问题`questions`生成对应的`answers`。
+## 第三步，利用`GPT3`中的`text-davinci-003`模型，根据`context`和问题`questions`生成对应的`answers`
+
+简单说，就是向`text-davinci-003`输入如下`prompt`:
+
+```
+ "Write answer based on the text below\n\nText: {row.context}\n\nQuestions:\n{row.questions}\n\nAnswers:\n1."
+```
 
 `answers`就是`questions`字段对应的问题的答案。
 
