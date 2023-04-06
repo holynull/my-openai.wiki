@@ -23,8 +23,28 @@ CUDA检查一下版本，11.7以下可能会有奇怪的bug。找不到GPU之类
 执行测试的命令，写在Makefile里：
 
 ```
-
+TARGET_FOLDER=/home/ubuntu/LLaMA-
+ADAPTER_PATH=/home/ubuntu/LLaMA-Adapter/llama_adapter_len10_layer30_release.pth
+MODEL_SIZE=7B
+test:
+	torchrun --nproc_per_node 1 example.py --ckpt_dir $(TARGET_FOLDER)$(MODEL_SIZE) --tokenizer_path $(TARGET_FOLDER)$(MODEL_SIZE)/tokenizer.model --adapter_path $(ADAPTER_PATH)
 ```
+
+坑：
+
+1、对GPU不熟悉，本地开发环境的GPU不支持计算。
+
+2、对Nvidia的软件不熟悉。开始使用AWS Linux 操作系统，会出很多奇怪的问题。
+
+3、开始对硬盘容量估计不足。
+
+4、对Nvidia软件不熟悉，安装了好多次，都不能运行。各种版本不兼容，找不到GPU等问题。
+
+5、torch不熟悉。文档里的测试命令写的比较模糊。请参考Makefile内容
+
+6、LLM的7B模型和Adapter的模型分别是两个模型，要分别下载。需要仔细看文档。
+
+
 
 
 
