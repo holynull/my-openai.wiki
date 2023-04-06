@@ -14,5 +14,17 @@ https://developer.nvidia.com/cuda-gpus
 
 数据硬盘大小>50G，因为LLM模型将近14G，而Adapter的模型将近5G；考虑之后测试训练流程，所以选择了60G gp3硬盘。
 
+Nvidia CUDA等软件的安装，参考如下文章：
+
+https://zhuanlan.zhihu.com/p/79059379
+
+CUDA检查一下版本，11.7以下可能会有奇怪的bug。找不到GPU之类的。
+
+执行测试的命令，写在Makefile里：
+
+```
+
+```
+
 
 
