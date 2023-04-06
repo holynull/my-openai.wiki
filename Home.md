@@ -17,3 +17,5 @@ Welcome to the my-openai wiki!
 [笔记八——利用GPT3模型帮助生成训练数据](./笔记八——利用GPT3模型帮助生成训练数据)
 
 [笔记九——LLaMA-Adapter](./笔记九——LLaMA-Adapter)
+
+[笔记十——测试LLaMA Adapter安装](./笔记十——测试LLaMA-Adapter)
