@@ -42,5 +42,7 @@ README中关于Training，说会尽快推出training code，所以现在还没�
 
 > We will release the training code soon...
 
+而Alapaca是提供了`generation_instruction.py`和`train.py`
+
 
 
