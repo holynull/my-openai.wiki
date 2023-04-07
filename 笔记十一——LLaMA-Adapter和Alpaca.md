@@ -34,5 +34,13 @@ test:
 
 这里为什么`max_batch_size`改成`9`？是因为服务器只有1个24G GPU，`example.py`中默认的值是32，改成16后，也没有解决问题。最后改成2后，报一个Assert错误`AssertError(9,2)`。所以，最小值应该是9。
 
+## 关于Adapter的没有提供训练code问题
+
+因为`example.py`是一个通过用户输入`prompt`，模型给出`completion`的例子。而项目中，没有给出train或者fine-tuning的例子。
+
+README中关于Training，说会尽快推出training code，所以现在还没有training code。
+
+> We will release the training code soon...
+
 
 
