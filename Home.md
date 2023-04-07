@@ -19,3 +19,5 @@ Welcome to the my-openai wiki!
 [笔记九——LLaMA-Adapter](./笔记九——LLaMA-Adapter)
 
 [笔记十——测试LLaMA Adapter安装](./笔记十——测试LLaMA-Adapter)
+
+[笔记十一——LLaMA Adapter和Alpaca](./笔记十一——LLaMA Adapter和Alpaca)
