@@ -22,3 +22,5 @@ Welcome to the my-openai wiki!
 
 [笔记十一——LLaMA Adapter和Alpaca](./笔记十一——LLaMA-Adapter和Alpaca)
 
+[笔记十二——Chinese Alpaca 13B](./笔记十二——Chinese-Alpaca-13B)
+
