@@ -8,7 +8,7 @@ https://github.com/ymcui/Chinese-LLaMA-Alpaca
 
 ```
 git clone https://github.com/huggingface/transformers.git
-https://github.com/ymcui/Chinese-LLaMA-Alpaca.git
+git clone https://github.com/ymcui/Chinese-LLaMA-Alpaca.git
 ```
 因为所有的模型都是基于LLaMA 13B模型，所以需要先下载LLaMA 13B模型。
 
