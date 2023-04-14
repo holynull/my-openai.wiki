@@ -24,3 +24,4 @@ Welcome to the my-openai wiki!
 
 [笔记十二——Chinese Alpaca 13B](./笔记十二——Chinese-Alpaca-13B)
 
+[笔记十三——结构化数据到自然语言分析](./笔记十三——结构化数据到自然语言分析)
